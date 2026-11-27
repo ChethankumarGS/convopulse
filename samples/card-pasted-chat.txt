@@ -1,0 +1,4 @@
+Customer: my payment failed, here is my card number 4111 1111 1111 1111 can you charge it again
+Agent: Please don't share full card numbers in chat. For your security I will send you a secure payment link instead.
+Customer: ok please send the link
+Agent: I will send it right away to your registered email.

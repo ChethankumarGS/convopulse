@@ -1,0 +1,5 @@
+Agent: Good afternoon, how may I assist?
+Customer: This is ridiculous. My order is three weeks late and this is the fourth time I'm calling. This is unacceptable.
+Customer: I can't afford to wait any longer, I already paid. Get me your manager right now or I will sue you in consumer court.
+Agent: I completely understand your frustration and I apologize. Let me escalate this to my supervisor immediately and we will process a full refund if the order doesn't ship within 48 hours.
+Customer: You need to make sure this doesn't happen again.

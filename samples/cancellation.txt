@@ -1,0 +1,4 @@
+Customer: I want to cancel my subscription and close my account. I moved to a competitor.
+Agent: I'm sorry to see you go. I can process the cancellation today. We will send a confirmation once the account is deactivated.
+Customer: Please also delete my stored data. I believe GDPR gives me that right.
+Agent: You are right. I will raise a data deletion request with our privacy team and they will confirm within 30 days as required by GDPR.

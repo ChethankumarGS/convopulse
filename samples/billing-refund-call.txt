@@ -1,0 +1,6 @@
+Agent: Thanks for calling ConvoPulse support, how can I help you today?
+Customer: I was charged twice on my credit card this month and I want a refund for the duplicate charge.
+Agent: I'm really sorry about that. I can see the duplicate charge on your invoice. I will raise a refund request right away and I'll call you back tomorrow with the reference number.
+Customer: Please send me the confirmation email once it is processed.
+Agent: Of course. You will get the email within 24 hours. Is there anything else?
+Customer: No, that's all. Thank you.

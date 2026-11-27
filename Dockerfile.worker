@@ -1,0 +1,12 @@
+FROM golang:1.23-alpine AS build
+WORKDIR /src
+COPY worker/go.mod worker/go.sum ./
+RUN go mod download
+COPY worker/ ./
+RUN CGO_ENABLED=0 go build -o /out/worker ./cmd/worker
+
+FROM alpine:3.20
+RUN adduser -D worker
+USER worker
+COPY --from=build /out/worker /usr/local/bin/worker
+ENTRYPOINT ["worker"]

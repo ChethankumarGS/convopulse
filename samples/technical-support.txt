@@ -1,0 +1,4 @@
+Customer: Hi, the mobile app keeps crashing when I try to log in. It shows a 500 error after I enter my password.
+Agent: I'm sorry you're hitting that. Let me check the server logs for your account. I will reset your session tokens and confirm whether it's the known crash we're tracking.
+Customer: Can you also check why the dashboard is so slow?
+Agent: I'll look into the dashboard latency as well and get back to you by end of day.
